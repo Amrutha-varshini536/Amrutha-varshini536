@@ -192,6 +192,10 @@
   <a href="https://amrutha-varshini-port.web.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome" />
   </a>
+  <a href="mailto:amruthavarshini1115@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 </p>
 
 <p align="center">
